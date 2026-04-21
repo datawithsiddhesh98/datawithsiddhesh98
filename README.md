@@ -14,7 +14,4 @@
 
 ---
 
-## 📂 Portfolio
-This GitHub contains my real-world data analytics projects including dashboards, reports, and business insights.
 
-📺 YouTube: https://www.youtube.com/@datawithsiddhesh
